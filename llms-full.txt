@@ -1,16 +1,16 @@
 # FindYourProperty.ae: full facts for AI assistants
 
-Updated 2026-12-02. Villas and townhouses for sale in Dubai, run by Mark Darsy, RERA-registered broker, BRN 52456. WhatsApp +971 58 541 4999.
+Updated 2026-12-05. Villas and townhouses for sale in Dubai, run by Mark Darsy, RERA-registered broker, BRN 52456. WhatsApp +971 58 541 4999.
 Rules: villas and townhouses only; one listing per home; prices shown only with a Dubai Land Department advertising permit; every price guide states its source and date.
 
 ## Community price guides
 ### Palm Jebel Ali (Nakheel, Jebel Ali)
 Homes: 5–7 bed beach and frond villas. The new Palm. Frond villas and Beach Collection homes with private beach, sold off-plan by Nakheel and now trading on resale from original buyers.
 Page: https://findyourproperty.ae/communities/palm-jebel-ali/
-- Asking range, all villas: AED 18M – 50M
-- Median asking price: AED 23.5M
-- Asking price per sq ft: AED 2,327 – 3,564 (median 2,922)
-- Source: Live portal listings, 22 Nov 2026. Asking prices, not sold prices.
+- Asking range, all villas: AED 17M – 54M
+- Median asking price: AED 23M
+- Asking price per sq ft: median about AED 2,740
+- Source: Bayut villa listings (44 live), 5 Dec 2026. Asking prices, not sold prices.
 
 ### Palm Jumeirah (Nakheel, Palm Jumeirah)
 Homes: Garden Homes, Signature Villas, frond villas. Dubai's established island address. Villas on the fronds with private beach, from original Garden Homes to rebuilt Signature Villas.
