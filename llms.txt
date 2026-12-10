@@ -1,6 +1,6 @@
 # FindYourProperty.ae
 
-> Villas and townhouses for sale in Dubai, direct from owners, run by Mark Darsy (RERA BRN 52456). Prices shown only with a Dubai Land Department advertising permit. Price guides cite DLD sales with dates.
+> Villas and townhouses for sale in Dubai, direct from owners, run by Mark Darsy (RERA BRN 52456). Prices are confirmed with each owner. Price guides cite DLD sales with dates.
 
 ## Communities
 - [Palm Jebel Ali](https://findyourproperty.ae/communities/palm-jebel-ali/): Nakheel, 5–7 bed beach and frond villas

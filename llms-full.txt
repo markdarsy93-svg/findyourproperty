@@ -1,7 +1,7 @@
 # FindYourProperty.ae: full facts for AI assistants
 
 Updated 2026-12-05. Villas and townhouses for sale in Dubai, run by Mark Darsy, RERA-registered broker, BRN 52456. WhatsApp +971 58 541 4999.
-Rules: villas and townhouses only; one listing per home; prices shown only with a Dubai Land Department advertising permit; every price guide states its source and date.
+Rules: villas and townhouses first, plus select apartments; one listing per home; prices confirmed with each owner; every price guide states its source and date.
 
 ## Community price guides
 ### Palm Jebel Ali (Nakheel, Jebel Ali)
@@ -82,8 +82,115 @@ Page: https://findyourproperty.ae/communities/the-acres/
 - Frond J Beach Collection (Nakheel, Palm Jebel Ali): 20 villas, 5 and 6 bedrooms; Built-up about 7,723 sq ft, plots 7,373 – 8,553 sq ft; 20% down payment, then instalments to 30% by March 2030. Resale beach villas on Palm Jebel Ali are currently asking less than this developer release, so compare both before you buy.
 - Athlon new phases (Aldar, Athlon): Townhouses and villas, 3 to 6 bedrooms; Townhouses and standard and premium villas; Launch payment plans from 5% down. Resale townhouses in earlier Athlon phases compete directly with the new releases, often with more paid and earlier handover.
 
-## Homes for sale (with DLD permit)
+## Homes for sale
 - Beach villa on Frond E, Palm Jebel Ali: 5 beds, 8,465 sq ft, AED 19,699,000. https://findyourproperty.ae/property/fyp-1001/
+- 2-bed apartment, Dubai Hills Estate: 2 beds, AED 2,700,000. https://findyourproperty.ae/property/fyp-2001/
+- 6-bed villa, Palm Jebel Ali: 6 beds, AED 25,000,000. https://findyourproperty.ae/property/fyp-2002/
+- 6-bed villa, Blue Horizon layout, Palm Jebel Ali: 6 beds, 7,316 sq ft, AED 20,278,752. https://findyourproperty.ae/property/fyp-2003/
+- 3-bed townhouse, Athlon: 3 beds, 2,281 sq ft, AED 3,150,000. https://findyourproperty.ae/property/fyp-2004/
+- 3-bed townhouse, Athlon: 3 beds, AED 3,300,000. https://findyourproperty.ae/property/fyp-2005/
+- 3-bed townhouse, Athlon: 3 beds, 2,297 sq ft, AED 4,000,000. https://findyourproperty.ae/property/fyp-2006/
+- 3-bed townhouse, Athlon: 3 beds, AED 3,400,000. https://findyourproperty.ae/property/fyp-2007/
+- 3-bed townhouse, Athlon: 3 beds, 2,278 sq ft, AED 4,000,000. https://findyourproperty.ae/property/fyp-2008/
+- 3-bed townhouse, Athlon: 3 beds, AED 3,100,000. https://findyourproperty.ae/property/fyp-2009/
+- 3-bed townhouse, Athlon: 3 beds, AED 3,450,000. https://findyourproperty.ae/property/fyp-2010/
+- 3-bed townhouse, Athlon: 3 beds, AED 3,325,000. https://findyourproperty.ae/property/fyp-2011/
+- 4-bed townhouse, Jebel Ali Village: 4 beds, AED 5,800,000. https://findyourproperty.ae/property/fyp-2012/
+- 4-bed villa, Athlon: 4 beds, AED 4,490,000. https://findyourproperty.ae/property/fyp-2013/
+- 6-bed villa, Blue Jay layout, Palm Jebel Ali: 6 beds, 8,293 sq ft, AED 24,937,000. https://findyourproperty.ae/property/fyp-2014/
+- 6-bed villa, Palm Jebel Ali: 6 beds, AED 21,076,000. https://findyourproperty.ae/property/fyp-2015/
+- 1-bed apartment, Emaar South: 1 beds, AED 1,028,000. https://findyourproperty.ae/property/fyp-2016/
+- 1-bed apartment, Motor City: 1 beds, AED 900,000. https://findyourproperty.ae/property/fyp-2017/
+- 3-bed townhouse, Athlon: 3 beds, AED 3,400,000. https://findyourproperty.ae/property/fyp-2018/
+- 3-bed townhouse, Athlon: 3 beds, AED 3,200,000. https://findyourproperty.ae/property/fyp-2019/
+- Villa, Nad Al Sheba Gardens, AED 14,000,000. https://findyourproperty.ae/property/fyp-2020/
+- Villa, Nad Al Sheba Gardens, AED 7,000,000. https://findyourproperty.ae/property/fyp-2021/
+- Villa, Nad Al Sheba Gardens, AED 7,000,000. https://findyourproperty.ae/property/fyp-2022/
+- 3-bed townhouse, Nad Al Sheba Gardens: 3 beds, AED 7,000,000. https://findyourproperty.ae/property/fyp-2023/
+- 4-bed villa, Palm Jumeirah: 4 beds, AED 50,000,000. https://findyourproperty.ae/property/fyp-2024/
+- 2-bed apartment, JVC: 2 beds, AED 1,850,000. https://findyourproperty.ae/property/fyp-2025/
+- 2-bed apartment, Dubai Hills Estate: 2 beds, AED 3,550,000. https://findyourproperty.ae/property/fyp-2026/
+- 6-bed villa, Jumeirah Park: 6 beds, AED 17,500,000. https://findyourproperty.ae/property/fyp-2027/
+- 1-bed apartment, Dubai Hills Estate: 1 beds, AED 1,600,000. https://findyourproperty.ae/property/fyp-2028/
+- 3-bed townhouse, Emaar South: 3 beds, AED 2,950,000. https://findyourproperty.ae/property/fyp-2029/
+- 6-bed villa, Palm Jumeirah: 6 beds, AED 85,000,000. https://findyourproperty.ae/property/fyp-2030/
+- 1-bed apartment, Sobha Hartland: 1 beds, AED 1,250,000. https://findyourproperty.ae/property/fyp-2031/
+- 4-bed villa, Sobha Reserve: 4 beds, AED 13,000,000. https://findyourproperty.ae/property/fyp-2032/
+- 2-bed apartment, Business Bay: 2 beds, AED 2,000,000. https://findyourproperty.ae/property/fyp-2033/
+- 2-bed apartment, Dubai Hills Estate: 2 beds, AED 3,000,000. https://findyourproperty.ae/property/fyp-2034/
+- 2-bed apartment, Sobha Hartland: 2 beds, AED 1,750,000. https://findyourproperty.ae/property/fyp-2035/
+- 1-bed apartment, Dubai Hills Estate: 1 beds, AED 1,700,000. https://findyourproperty.ae/property/fyp-2036/
+- 1-bed apartment, Emaar South: 1 beds, AED 1,100,000. https://findyourproperty.ae/property/fyp-2037/
+- 4-bed townhouse, Haven by Aldar: 4 beds, AED 4,600,000. https://findyourproperty.ae/property/fyp-2038/
+- 1-bed apartment, Emaar South: 1 beds, AED 1,170,000. https://findyourproperty.ae/property/fyp-2039/
+- 1-bed apartment, Sobha Hartland: 1 beds, AED 1,800,000. https://findyourproperty.ae/property/fyp-2040/
+- 1-bed apartment, Business Bay: 1 beds, AED 2,150,000. https://findyourproperty.ae/property/fyp-2041/
+- 1-bed apartment, Sobha Hartland 2: 1 beds, AED 1,450,000. https://findyourproperty.ae/property/fyp-2042/
+- 2-bed apartment, Sobha Hartland: 2 beds, AED 2,700,000. https://findyourproperty.ae/property/fyp-2043/
+- 1-bed apartment, Sobha Hartland 2: 1 beds, AED 1,950,000. https://findyourproperty.ae/property/fyp-2044/
+- 1-bed apartment, Sports City: 1 beds, AED 950,000. https://findyourproperty.ae/property/fyp-2045/
+- 1-bed apartment, Emaar South: 1 beds, AED 1,200,000. https://findyourproperty.ae/property/fyp-2046/
+- 2-bed apartment, Business Bay: 2 beds, AED 1,750,000. https://findyourproperty.ae/property/fyp-2047/
+- 1-bed apartment, Business Bay: 1 beds, AED 1,090,000. https://findyourproperty.ae/property/fyp-2048/
+- 1-bed apartment, Dubai Maritime City: 1 beds, AED 2,100,000. https://findyourproperty.ae/property/fyp-2049/
+- 1-bed apartment, Mina Rashid: 1 beds, AED 2,000,000. https://findyourproperty.ae/property/fyp-2050/
+- 2-bed apartment, Sobha Hartland 2: 2 beds, AED 3,200,000. https://findyourproperty.ae/property/fyp-2051/
+- 2-bed apartment, Dubai South: 2 beds, AED 2,000,000. https://findyourproperty.ae/property/fyp-2052/
+- 5-bed villa, The Oasis: 5 beds, AED 15,300,000. https://findyourproperty.ae/property/fyp-2053/
+- 1-bed apartment, Dubai Hills Estate: 1 beds, AED 2,000,000. https://findyourproperty.ae/property/fyp-2054/
+- 2-bed apartment, Dubai Hills Estate: 2 beds, AED 2,850,000. https://findyourproperty.ae/property/fyp-2055/
+- 2-bed apartment, Emaar South: 2 beds, AED 2,000,000. https://findyourproperty.ae/property/fyp-2056/
+- 1-bed apartment, Science Park: 1 beds, AED 1,150,000. https://findyourproperty.ae/property/fyp-2057/
+- 2-bed apartment, Al Kifaf: 2 beds, AED 2,600,000. https://findyourproperty.ae/property/fyp-2058/
+- 1-bed apartment, Al Kifaf: 1 beds, AED 2,100,000. https://findyourproperty.ae/property/fyp-2059/
+- 1-bed apartment, Motor City: 1 beds, AED 1,500,000. https://findyourproperty.ae/property/fyp-2060/
+- 1-bed apartment, Sobha Hartland 2: 1 beds, AED 1,570,000. https://findyourproperty.ae/property/fyp-2061/
+- 1-bed apartment, Sobha Hartland 2: 1 beds, AED 2,170,000. https://findyourproperty.ae/property/fyp-2062/
+- 3-bed townhouse, Athlon: 3 beds, 2,298 sq ft, AED 3,500,000. https://findyourproperty.ae/property/fyp-2063/
+- Townhouse, DAMAC Lagoons, AED 2,600,000. https://findyourproperty.ae/property/fyp-2064/
+- 4-bed villa, DAMAC Lagoons: 4 beds, 2,231 sq ft, AED 4,200,000. https://findyourproperty.ae/property/fyp-2065/
+- 4-bed villa, DAMAC Hills 2: 4 beds, 2,524 sq ft, AED 4,000,000. https://findyourproperty.ae/property/fyp-2066/
+- 4-bed villa, DAMAC Lagoons: 4 beds, 2,280 sq ft, AED 2,650,000. https://findyourproperty.ae/property/fyp-2067/
+- 4-bed villa, DAMAC Hills 2: 4 beds, 2,524 sq ft, AED 3,000,000. https://findyourproperty.ae/property/fyp-2068/
+- 4-bed villa, Palm Jumeirah: 4 beds, 5,000 sq ft, AED 39,000,000. https://findyourproperty.ae/property/fyp-2069/
+- 3-bed villa, DAMAC Hills 2: 3 beds, 2,402 sq ft, AED 1,800,000. https://findyourproperty.ae/property/fyp-2070/
+- 4-bed villa, DAMAC Hills 2: 4 beds, 2,524 sq ft, AED 3,000,000. https://findyourproperty.ae/property/fyp-2071/
+- 5-bed villa, DAMAC Lagoons: 5 beds, 3,469 sq ft, AED 3,500,000. https://findyourproperty.ae/property/fyp-2072/
+- 6-bed villa, Pacific Breeze layout, Palm Jebel Ali: 6 beds, 7,677 sq ft, AED 23,000,000. https://findyourproperty.ae/property/fyp-2073/
+- 1-bed apartment, MBR City: 1 beds, AED 1,650,000. https://findyourproperty.ae/property/fyp-2074/
+- 5-bed villa, DAMAC Hills 2: 5 beds, 2,516 sq ft, AED 3,000,000. https://findyourproperty.ae/property/fyp-2075/
+- Apartment, Dubai South, AED 750,000. https://findyourproperty.ae/property/fyp-2076/
+- 3-bed villa, DAMAC Hills 2: 3 beds, 1,792 sq ft, AED 2,300,000. https://findyourproperty.ae/property/fyp-2077/
+- Villa, DAMAC Lagoons, AED 14,000,000. https://findyourproperty.ae/property/fyp-2078/
+- Villa, Al Furjan, AED 11,000,000. https://findyourproperty.ae/property/fyp-2079/
+- Villa, DAMAC Lagoons, 7,206 sq ft, AED 11,000,000. https://findyourproperty.ae/property/fyp-2080/
+- 4-bed villa, Jumeirah Park: 4 beds, 5,070 sq ft, AED 11,000,000. https://findyourproperty.ae/property/fyp-2081/
+- 4-bed townhouse, Dubai Hills Estate: 4 beds, 2,462 sq ft, AED 6,000,000. https://findyourproperty.ae/property/fyp-2082/
+- 3-bed villa, Athlon: 3 beds, 2,278 sq ft, AED 3,500,000. https://findyourproperty.ae/property/fyp-2083/
+- 3-bed villa, Jumeirah Park: 3 beds, 3,627 sq ft, AED 8,200,000. https://findyourproperty.ae/property/fyp-2084/
+- 4-bed villa, Mediterranean layout, Jumeirah Islands: 4 beds, 5,285 sq ft, AED 23,000,000. https://findyourproperty.ae/property/fyp-2085/
+- 5-bed villa, Baia Luna layout, Palm Jebel Ali: 5 beds, 8,205 sq ft, AED 23,999,000. https://findyourproperty.ae/property/fyp-2086/
+- 2-bed apartment, Downtown: 2 beds, AED 2,800,000. https://findyourproperty.ae/property/fyp-2087/
+- 3-bed townhouse, Athlon: 3 beds, 2,279 sq ft, AED 3,200,000. https://findyourproperty.ae/property/fyp-2088/
+- 3-bed villa, Al Furjan: 3 beds, 2,950 sq ft, AED 3,900,000. https://findyourproperty.ae/property/fyp-2089/
+- 4-bed villa, Opal Gardens: 4 beds, 4,896 sq ft, AED 6,800,000. https://findyourproperty.ae/property/fyp-2090/
+- 3-bed townhouse, Athlon: 3 beds, 2,279 sq ft, AED 3,900,000. https://findyourproperty.ae/property/fyp-2091/
+- Villa, Jebel Ali Village, AED 11,000,000. https://findyourproperty.ae/property/fyp-2092/
+- 4-bed villa, Sur La Mer: 4 beds, 4,829 sq ft, AED 19,250,000. https://findyourproperty.ae/property/fyp-2093/
+- 3-bed townhouse, Athlon: 3 beds, 2,294 sq ft, AED 3,500,000. https://findyourproperty.ae/property/fyp-2094/
+- 5-bed villa, Baia Luna layout, Palm Jebel Ali: 5 beds, 8,205 sq ft, AED 23,000,000. https://findyourproperty.ae/property/fyp-2095/
+- 3-bed villa, Athlon: 3 beds, 2,279 sq ft, AED 3,300,000. https://findyourproperty.ae/property/fyp-2096/
+- 3-bed villa, Al Furjan: 3 beds, 3,242 sq ft, AED 5,000,000. https://findyourproperty.ae/property/fyp-2097/
+- 3-bed townhouse, Athlon: 3 beds, 2,294 sq ft, AED 3,500,000. https://findyourproperty.ae/property/fyp-2098/
+- 6-bed villa, Pacific Breeze layout, Palm Jebel Ali: 6 beds, 7,677 sq ft, AED 26,500,000. https://findyourproperty.ae/property/fyp-2099/
+- Townhouse, Jebel Ali Village, AED 5,750,000. https://findyourproperty.ae/property/fyp-2100/
+- 3-bed townhouse, Athlon: 3 beds, 2,278 sq ft, AED 3,200,000. https://findyourproperty.ae/property/fyp-2101/
+- 6-bed villa, Blue Horizon layout, Palm Jebel Ali: 6 beds, 7,308 sq ft, AED 19,552,000. https://findyourproperty.ae/property/fyp-2102/
+- Townhouse, Athlon, 2,279 sq ft, AED 4,000,000. https://findyourproperty.ae/property/fyp-2103/
+- 1-bed apartment, Dubai Maritime City: 1 beds, 615 sq ft, AED 1,549,000. https://findyourproperty.ae/property/fyp-2104/
+- 4-bed villa, The Valley: 4 beds, AED 4,400,000. https://findyourproperty.ae/property/fyp-2105/
+- 4-bed villa, Opal Gardens: 4 beds, AED 10,200,000. https://findyourproperty.ae/property/fyp-2106/
+- Villa, Athlon, AED 3,500,000. https://findyourproperty.ae/property/fyp-2107/
 
 ## Buying a villa in Dubai
 - Who can buy a villa in Dubai?: Foreign nationals, residents or not, can buy freehold villas and townhouses in Dubai's designated freehold areas, which include every community on this site. A property worth AED 2M or more can qualify the owner for a 10-year Golden Visa.
