@@ -120,14 +120,15 @@ document.querySelectorAll('form[data-lead]').forEach(function(f){f.addEventListe
 
 // brochure download: name + WhatsApp once, then the file
 var dlg=document.getElementById('dlg'),pend=null;
-function getf(h){var a=document.createElement('a');a.href=h;a.download='';a.target='_blank';document.body.appendChild(a);a.click();a.remove();if(window.gtag)gtag('event','file_download',{file_name:h})}
+function bu(a){try{return atob(a.dataset.u||'')}catch(x){return ''}}
+function getf(h){if(!h)return;var a=document.createElement('a');a.href=h;a.download='';a.target='_blank';document.body.appendChild(a);a.click();a.remove();if(window.gtag)gtag('event','file_download',{file_name:h})}
 document.querySelectorAll('a[data-br]').forEach(function(a){a.addEventListener('click',function(e){
  var ok=false;try{ok=localStorage.getItem('fyp_br')=='1'}catch(x){}
- if(ok||!dlg||!dlg.showModal)return;e.preventDefault();pend=a;dlg.querySelector('[name=brochure]').value=a.dataset.br;dlg.showModal()})});
+ e.preventDefault();if(ok){getf(bu(a));return}if(!dlg)return;pend=a;dlg.querySelector('[name=brochure]').value=a.dataset.br;if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')})});
 if(dlg){dlg.querySelector('.x').onclick=function(){dlg.close()};dlg.querySelector('form').addEventListener('submit',function(e){e.preventDefault();var f=e.target,d={_subject:C.domain+': '+f.dataset.dl,_template:'table',page:location.href};
  f.querySelectorAll('[name]').forEach(function(el){if(el.value)d[el.name]=el.value});
  try{fetch(C.fs,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d),keepalive:true}).catch(function(){})}catch(x){}
- try{localStorage.setItem('fyp_br','1')}catch(x){}if(window.gtag)gtag('event','generate_lead',{form:'brochure'});dlg.close();if(pend)getf(pend.href)})}
+ try{localStorage.setItem('fyp_br','1')}catch(x){}if(window.gtag)gtag('event','generate_lead',{form:'brochure'});dlg.close();if(pend)getf(bu(pend))})}
 // gallery lightbox
 document.querySelectorAll('.gal a').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var d=document.createElement('div');d.className='lb';d.innerHTML='<img alt="">';d.firstChild.src=a.href;d.onclick=function(){d.remove()};document.body.appendChild(d)})});
 // search page
